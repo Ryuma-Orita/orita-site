@@ -4,7 +4,7 @@
 # ============================================================
 
 baseURL = "https://ryuma-orita.netlify.app/"
-theme = "blowfish"
+# テーマは Hugo モジュールとして config/_default/module.toml で読み込む
 
 # ★ 英語をサブフォルダなしのルートに置く（/publication/... のまま）
 defaultContentLanguage = "en"

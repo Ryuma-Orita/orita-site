@@ -1,0 +1,3 @@
+# Blowfish テーマを Hugo モジュールとして読み込む。版は go.mod で固定する。
+[[imports]]
+  path = "github.com/nunocoracao/blowfish/v2"
