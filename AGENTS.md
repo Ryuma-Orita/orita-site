@@ -22,7 +22,7 @@
 - Hugo＋Blowfish、Netlifyでの公開を継続する。
 - 既存URL、英語をルートに置く設定、多言語構成、独自表示を保持する。
 - `defaultContentLanguage = "en"`、`defaultContentLanguageInSubdir = false`、`removePathAccents = true` を通常の更新で変更しない。
-- 表示修正は原則として `layouts/` と `assets/css/custom.css` で行う。`themes/blowfish/` 本体の変更は避ける。
+- 表示修正は原則として `layouts/` と `assets/css/custom.css` で行う。テーマは Hugo モジュール（`go.mod` で版を固定）として読み込み、テーマ本体は変更しない。
 - 大規模なデザイン変更、テーマ・Hugoの更新、ホスティング移行は別途提案する。
 - 査読の進め方は下記の「査読と記録」に従う。定期実行は個別の依頼なしに追加しない。認証情報・Secret値をチャットに求めたり、コミットしたりしない。
 
